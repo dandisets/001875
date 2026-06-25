@@ -1,0 +1,48 @@
+[submodule "sub-16wTEMSciatic1/micr/sub-16wTEMSciatic1_sample-16wTEMSciatic1_run-01_BF.ome.zarr"]
+	path = sub-16wTEMSciatic1/micr/sub-16wTEMSciatic1_sample-16wTEMSciatic1_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/af991e5e-76e4-4473-8893-0db4d8a4faaf
+	datalad-id = a4a489f3-e610-40f9-a258-ade23bfd2cdc
+[submodule "sub-24wIEFD1/micr/sub-24wIEFD1_sample-24wIEFD1_run-01_BF.ome.zarr"]
+	path = sub-24wIEFD1/micr/sub-24wIEFD1_sample-24wIEFD1_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/509ffff8-a33b-4b36-9615-1f4b7838ba11
+	datalad-id = 0a71c1b3-8add-4dd0-af9b-1a03eed91e49
+[submodule "sub-24wIEFD2/micr/sub-24wIEFD2_sample-24wIEFD2_run-01_BF.ome.zarr"]
+	path = sub-24wIEFD2/micr/sub-24wIEFD2_sample-24wIEFD2_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/a52d71f3-5958-458b-8fae-8cbad6f6b862
+	datalad-id = c37a1447-649b-4f97-a3a1-97e83dc09506
+[submodule "sub-24wIEFD3/micr/sub-24wIEFD3_sample-24wIEFD3_run-01_BF.ome.zarr"]
+	path = sub-24wIEFD3/micr/sub-24wIEFD3_sample-24wIEFD3_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/84359884-a0b3-4470-9468-4c54c34625a3
+	datalad-id = daac22cd-9e5c-4143-8777-03651f9a48f3
+[submodule "sub-16wTEMSciatic2/micr/sub-16wTEMSciatic2_sample-16wTEMSciatic2_run-01_BF.ome.zarr"]
+	path = sub-16wTEMSciatic2/micr/sub-16wTEMSciatic2_sample-16wTEMSciatic2_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/006d0be7-28ff-441e-9350-0f7101267230
+	datalad-id = 9c31a960-9e53-42fd-8738-bedff219971b
+[submodule "sub-8wIEFD1/micr/sub-8wIEFD1_sample-8wIEFD1_run-01_BF.ome.zarr"]
+	path = sub-8wIEFD1/micr/sub-8wIEFD1_sample-8wIEFD1_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/33cecba4-c8e0-4d29-adb0-93fd5bfd0f44
+	datalad-id = 6550a8d0-32d0-41b7-87ce-c3154e1183c3
+[submodule "sub-DANDIIDs/micr/sub-DANDIIds_sample-DANDIIDs_run-01_BF.ome.zarr"]
+	path = sub-DANDIIDs/micr/sub-DANDIIds_sample-DANDIIDs_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/ee73788e-d6cd-446a-8faf-a5c045e633db
+	datalad-id = 84f2e6cc-51ee-4443-9272-f92d63f98ca2
+[submodule "sub-8wIEFD2/micr/sub-8wIEFD2_sample-8wIEFD2_run-01_BF.ome.zarr"]
+	path = sub-8wIEFD2/micr/sub-8wIEFD2_sample-8wIEFD2_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/57766f5b-45f8-4d56-a42d-a8a1abfb6a78
+	datalad-id = 87dbf276-a304-43d1-87ac-4d47731bf9b2
+[submodule "sub-8wIEFD3/micr/sub-8wIEFD3_sample-8wIEFD3_run-01_BF.ome.zarr"]
+	path = sub-8wIEFD3/micr/sub-8wIEFD3_sample-8wIEFD3_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/6194b6de-ce27-4217-a2e0-a78b02f5f317
+	datalad-id = 02ed483d-3006-4088-ab4c-2a51a79d1eab
+[submodule "sub-8wTEMSural2/micr/sub-8wTEMSural2_sample-8wTEMSural2_run-01_BF.ome.zarr"]
+	path = sub-8wTEMSural2/micr/sub-8wTEMSural2_sample-8wTEMSural2_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/a36a9634-b7fc-48c0-b0b6-8f4907f0a3e3
+	datalad-id = 4924f835-b23f-4dfe-b6c7-29850499f998
+[submodule "sub-DRG1H91/micr/sub-DRG1H91_sample-DRG1H91_stain-1H9_run-01_BF.ome.zarr"]
+	path = sub-DRG1H91/micr/sub-DRG1H91_sample-DRG1H91_stain-1H9_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/505cd539-b10f-4e27-a7d0-c8556b606d0c
+	datalad-id = b5a587a8-e253-46f1-ac22-f3c4f6aa67c6
+[submodule "sub-Sciatic1H91/micr/sub-Sciatic1H91_sample-Sciatic1H91_stain-1H9_run-01_BF.ome.zarr"]
+	path = sub-Sciatic1H91/micr/sub-Sciatic1H91_sample-Sciatic1H91_stain-1H9_run-01_BF.ome.zarr
+	url = https://github.com/dandizarrs/b5a5e92b-1886-4204-ba94-43b2a2bbdb21
+	datalad-id = 91a1e65b-4137-4ab0-95db-2ede2bca44bd
